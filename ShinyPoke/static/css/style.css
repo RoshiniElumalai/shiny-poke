@@ -1,0 +1,59 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Anatolian+Hieroglyphs&display=swap');
+
+html{
+    font-size: 14px;
+}
+
+body{
+    font-family: 'Noto Sans', sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+
+.old_price{
+
+    font-weight: bold;
+    color: red;
+}
+
+.new_price{
+    font-weight: bold;
+    background-color: green;
+    color: whitesmoke;
+    padding: 2px;
+    border-radius: 5px;
+}
+
+.hr{
+    border-color: white;
+}
+
+.carousel-item img {
+    object-fit: cover;
+    object-position: top;
+    height: 60vh;
+    overflow: hidden;
+}
+
+.pic-box{
+    position: relative;
+
+}
+
+.hot{
+    background-color: orangered;
+    color: whitesmoke;
+    width: 50px;
+    text-align: center;
+    font-weight: bold;
+    display: inline-block;
+    border-radius: 5px;
+    padding: 5px;
+    position: absolute;
+    top: 0;
+    right: 25px;
+    z-index: 10;
+}
